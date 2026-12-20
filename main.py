@@ -3,10 +3,9 @@
 import os
 from pathlib import Path
 
-LINE = (
-    "April: last drink. May: plastic fern, my window. June: I quit. "
-    "You dust me before guests so the corpse looks loved."
-)
+TIMELINE = "April: last drink. May: plastic fern, my window. June: I quit."
+PUNCH = "You dust me before guests so the corpse looks loved."
+LINE = f"{TIMELINE} {PUNCH}"
 
 
 def main() -> None:
